@@ -10,6 +10,6 @@ Here's a list:
 And another list perhaps
 * Something
 * Something else
-* Different thing
+* Different things
 
 `This is code for "get the car"`
